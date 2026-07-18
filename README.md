@@ -1,6 +1,5 @@
 # MSFoundryChunkingEmbedding
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Sentence-aware text chunking and embedding generation using **Microsoft Foundry** (Azure AI Foundry), via the standard OpenAI Python SDK pointed at the Azure OpenAI resource endpoint.
 
